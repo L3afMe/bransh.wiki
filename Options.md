@@ -1,9 +1,7 @@
 # Options
 
-Options can be set with
-```
-set <option> <value>
-```
+Options are stored in local variables which are set with the `set` command.
+To set environment variables, prefix the name with `ENV:`
 
 ### Prompt
 
