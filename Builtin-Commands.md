@@ -1,3 +1,16 @@
+## Aliases
+
+#### Description
+
+Create and delete aliases for commonly used or long commands.<br>
+Note: As of commit `fec0a18`, aliases are only supported as the first command meaning you can't pipe into an alias due to how parsing is done. This will be implemented in the future when parsing is rewritten.
+
+#### Syntax
+
+```
+alias <get/set/del/list> [key] [value]
+```
+
 ## Set
 
 #### Description
